@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Layout, Typography, Card, Row, Col, Statistic, Table, Button } from 'antd';
-import { LineChart, Line, BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 import { ArrowUpOutlined, ArrowDownOutlined, InfoCircleOutlined } from '@ant-design/icons';
 import axios from 'axios';
 import dayjs from 'dayjs';
@@ -127,8 +127,6 @@ function App() {
     { name: '国际重大新闻', value: sentimentStats.international.negative, type: '利空' },
     { name: '国际重大新闻', value: sentimentStats.international.neutral, type: '中性' },
   ] : [];
-
-  const COLORS = ['#52c41a', '#ff4d4f', '#faad14'];
 
   return (
     <Layout className="layout">
