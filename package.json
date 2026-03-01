@@ -1,0 +1,26 @@
+{
+  "name": "sentiment-demo-system",
+  "version": "1.0.0",
+  "description": "轻量舆情演示系统",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "build": "cd frontend && npm install && npm run build",
+    "update": "node scripts/fetch-data.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.6.12",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.6.0",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["舆情", "加密货币", "黄金", "A股", "美股"],
+  "author": "Lucas",
+  "license": "MIT"
+}
