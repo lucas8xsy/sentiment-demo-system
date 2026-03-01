@@ -24,9 +24,14 @@ function App() {
   const fetchData = async () => {
     setLoading(true);
     try {
+      // 尝试连接到本地API
+      const apiUrl = window.location.origin.startsWith('http://localhost') 
+        ? '/api' 
+        : 'http://localhost:8080/api';
+
       const [newsResponse, sentimentResponse] = await Promise.all([
-        axios.get('/api/news'),
-        axios.get('/api/sentiment')
+        axios.get(apiUrl + '/news'),
+        axios.get(apiUrl + '/sentiment')
       ]);
       setNews(newsResponse.data);
       setSentimentStats(sentimentResponse.data);
